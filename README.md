@@ -1,50 +1,79 @@
-# Applied-Statistics assessment
+# Applied Statistics Assessment
 
-This repository contains my submission for the Applied Statistics module.
-The project is written in a single Jupyter notebook in Python.
-The repository includes everything needed to run the notebook.
+This repository contains my assessment submission for the **Applied Statistics** module. The project explores statistical distributions, relationships, and group comparisons on the classic Iris dataset using Python in a single Jupyter notebook (`problems.ipynb`). It is designed both to be read directly on GitHub and to be reproduced locally or in a cloud environment.
 
-## Quick look
+## Contents
 
-- You can click on `problems.ipynb` in this repository and GitHub will display it in static format.
-- You can view and run the notebook in [Google Colab](https://colab.research.google.com/).
-- You can view the notebook using [nbviewer](https://nbviewer.org/) also.
+'''text
+├── problems.ipynb     # Main assessment notebook with analysis, code, visualizations, and commentary
+├── requirements.txt   # Python dependencies required to reproduce the environment
+└── README.md          # Project overview, setup instructions, and usage guide
 
-## Running the notebook
- 
-To run `problems.ipynb`, you can follow these steps:
+- problems.ipynb — Contains the full exploratory and statistical analysis, including problem explanations, Python implementations, plots, outputs, and interpretations.
 
-1. Clone the repository using [git](https://git-scm.com/).
-    ```bash
-   git clone <repository-url>
-   cd Applied-statistics
+- requirements.txt — Lists the Python packages needed to run the notebook.
 
-2. Ensure you have [Python](https://www.python.org/) installed. An easy way to get Python is to use [uv](https://docs.astral.sh/uv/) or [Anaconda](https://www.anaconda.com/download).
+- README.md — Provides documentation on the structure, setup, and execution of the project.
 
-3. Install the required dependencies by running:
-    Bash
-    pip install -r requirements.txt
+## Getting Started & Running the Notebook
 
-4. Launch Jupyter Notebook or VS Code, open problems.ipynb, and select Restart Kernel and Run All.
+You can view the rendered notebook directly on GitHub or open it in nbviewer / Google Colab for quick inspection. To run problems.ipynb yourself:
+
+### Option 1: Run Locally
+
+1. Clone the repository:
+git clone <https://github.com/JoannaMnich/Applied-statistics>
+cd Applied-Statistics
+
+2. Ensure Python version is installed (for example via uv, Anaconda, or a standard Python version installation) and create/activate a virtual environment if desired.
+
+3. Install the dependencies:
+pip install -r requirements.txt
+
+4. Open problems.ipynb in Visual Studio Code (with the Python and Jupyter extensions), Jupyter Notebook, or JupyterLab, select your Python interpreter/kernel, and choose Restart & Run All (or Restart Kernel and Run All).
+
+### Option 2: View or Run in the Browser
+
+- GitHub: Click problems.ipynb in the repository to view static rendered cells and outputs.
+
+- nbviewer: Paste the repository or notebook URL into nbviewer for an alternative static view.
+
+- Google Colab: Open the notebook in Google Colab if you prefer running cells in a hosted environment (note that you may need to ensure any required packages from requirements.txt are available in the Colab session).
 
 ## Dependencies
 
-The notebook depends on several key Python packages listed in requirements.txt, including:
+Key Python packages listed in requirements.txt include:
 
-- numpy (for numerical arrays)
+- numpy — numerical arrays and mathematical operations
 
-- pandas (for data manipulation and dataframes)
+- pandas — data manipulation and tabular data structures
 
-- matplotlib (for plotting and visualizations)
+- matplotlib — core plotting and data visualizations
 
-- seaborn (for statistical data visualization)
+- seaborn — statistical data visualization
 
-- statsmodels (for statistical modeling)
+- statsmodels — statistical modeling and inference tools
 
-## About the Notebook
+## Results and Approach
 
-The notebook provides an exploratory and statistical analysis of the classic Iris dataset, focusing on petal length and width characteristics. It investigates data distributions through histograms with normal curves, examines linear relationships and correlation coefficients both globally and per species, and utilizes independent-samples t-tests to evaluate pairwise differences. Finally, it applies a one-way ANOVA to compare group means simultaneously while controlling for type I error rates across multiple comparisons.
+The notebook presents an exploratory and statistical analysis of the classic Iris dataset, with a primary focus on petal length and petal width characteristics:
+
+- Distributions: Examines data distributions using histograms overlaid with normal curves.
+
+- Relationships & Correlation: Investigates linear relationships and correlation coefficients both globally across the dataset and separately per species.
+
+- Pairwise Comparisons: Uses independent-samples t-tests to evaluate differences between groups.
+
+- Multi-Group Comparison: Applies a one-way ANOVA to compare group means simultaneously while accounting for multiple comparisons and Type I error control.
+
+## Notes and Limitations
+
+- The Iris dataset is a classic benchmark dataset used here to demonstrate statistical workflows and hypothesis testing rather than to make domain claims about botanical field sampling.
+
+- Parametric tests such as t-tests and one-way ANOVA rely on assumptions (such as independence, normality within groups, and homogeneity of variance), which should be kept in mind when interpreting results.
+
+- This repository is an academic assessment submission; check course guidelines before reusing or distributing the material.
 
 ## About the Author
 
-I am a final-year student studying applied statistics and data analysis. This project reflects my practical application of statistical methods, data visualization, and reproducible research workflows using Python and Jupyter Notebooks.
+I am a student studying applied statistics and data analytics. This project demonstrates practical application of statistical methods, data visualization, and reproducible workflows in Python and Jupyter notebooks.

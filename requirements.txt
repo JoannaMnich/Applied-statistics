@@ -12,3 +12,5 @@ seaborn
 ipykernel
 # Statistical modeling.
 statsmodels
+# Scientific and statistical computing.
+scipy
